@@ -1,0 +1,12 @@
+#!/bin/bash
+# PRESIONLAB Samurái: cada actualización de omarchy-settings devuelve Plymouth al
+# tema de Omarchy. Esto lo regresa al samurái y reconstruye la imagen de arranque,
+# solo si hizo falta (o siempre con --rebuild).
+set -euo pipefail
+theme=presionlab-samurai
+[[ -d /usr/share/plymouth/themes/$theme ]] || exit 0
+if [[ $(plymouth-set-default-theme) != "$theme" ]] || [[ ${1:-} == --rebuild ]]; then
+  plymouth-set-default-theme "$theme"
+  echo "PRESIONLAB: Plymouth vuelve a $theme; reconstruyendo la imagen de arranque"
+  omarchy-boot-rebuild
+fi

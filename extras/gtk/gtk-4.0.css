@@ -1,0 +1,4 @@
+/* PRESIONLAB Minimal: íconos de la barra lateral (Nautilus y diálogos de archivos) en rojo */
+.navigation-sidebar image {
+  color: #ff1414;
+}

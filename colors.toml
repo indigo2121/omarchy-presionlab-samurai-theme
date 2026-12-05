@@ -1,0 +1,35 @@
+mode = "dark"
+
+# PRESIONLAB Samurái: negro, vidrio y rojo intenso
+accent = "#ff1414"
+selection = "#292929"
+muted = "#707070"
+
+background = "#151515"
+dark_background = "#0c0c0c"
+darker_background = "#080808"
+lighter_background = "#1f1f1f"
+
+foreground = "#c7c7c7"
+dark_foreground = "#4d4d4d"
+light_foreground = "#e0e0e0"
+bright_foreground = "#ffffff"
+
+active_border_color = "#ff1414"
+active_tab_background = "#1f1f1f"
+
+red = "#ff1414"
+yellow = "#f5c12e"
+orange = "#ec7a08"
+green = "#63993d"
+cyan = "#37a3a3"
+blue = "#4394e5"
+magenta = "#8476d1"
+brown = "#a60000"
+
+bright_red = "#f56e6e"
+bright_yellow = "#f9e0a2"
+bright_green = "#95d58e"
+bright_cyan = "#9ad8d8"
+bright_blue = "#92c5f9"
+bright_magenta = "#b6a6e9"

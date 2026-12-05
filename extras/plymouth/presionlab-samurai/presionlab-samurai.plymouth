@@ -1,0 +1,9 @@
+[Plymouth Theme]
+Name=PRESIONLAB Samurái
+Description=PRESIONLAB Samurái: descifrado de disco, arranque y apagado con el samurái sobre negro.
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/presionlab-samurai
+ScriptFile=/usr/share/plymouth/themes/presionlab-samurai/presionlab-samurai.script
+ConsoleLogBackgroundColor=0x0a0a0a

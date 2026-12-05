@@ -1,0 +1,20 @@
+{
+  "name": "PresionLAB Samurái",
+  "base": "dark-ansi",
+  "overrides": {
+    "claude": "#ff1414",
+    "claudeShimmer": "#ff6e6e",
+    "promptBorder": "#ff1414",
+    "promptBorderShimmer": "#ff6e6e",
+    "permission": "#ff1414",
+    "permissionShimmer": "#ff6e6e",
+    "suggestion": "#ff6e6e",
+    "remember": "#ff1414",
+    "planMode": "#ff1414",
+    "autoAccept": "#ff1414",
+    "fastMode": "#ff1414",
+    "fastModeShimmer": "#ff6e6e",
+    "briefLabelClaude": "#ff1414",
+    "rate_limit_fill": "#ff1414"
+  }
+}

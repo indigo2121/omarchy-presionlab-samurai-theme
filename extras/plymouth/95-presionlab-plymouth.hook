@@ -1,0 +1,13 @@
+# PRESIONLAB Samurái: devuelve Plymouth al samurái después de que omarchy-settings
+# lo cambie al tema de Omarchy.
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = omarchy-settings
+Target = plymouth
+
+[Action]
+Description = PRESIONLAB: manteniendo el arranque Samurái...
+When = PostTransaction
+Exec = /usr/local/bin/presionlab-plymouth

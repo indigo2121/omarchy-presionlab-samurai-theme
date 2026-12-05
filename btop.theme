@@ -1,0 +1,66 @@
+# PRESIONLAB Minimal: btop en grises con acento rojo
+
+theme[main_bg]="#151515"
+theme[main_fg]="#c7c7c7"
+theme[title]="#e0e0e0"
+theme[hi_fg]="#ff1414"
+theme[selected_bg]="#292929"
+theme[selected_fg]="#ffffff"
+theme[inactive_fg]="#4d4d4d"
+theme[graph_text]="#a3a3a3"
+theme[meter_bg]="#1f1f1f"
+theme[proc_misc]="#a3a3a3"
+
+# Marcos de las cajas: gris, salvo procesos con el acento
+theme[cpu_box]="#292929"
+theme[mem_box]="#292929"
+theme[net_box]="#292929"
+theme[proc_box]="#292929"
+theme[div_line]="#1f1f1f"
+
+# Temperatura: gris a rojo
+theme[temp_start]="#707070"
+theme[temp_mid]="#a3a3a3"
+theme[temp_end]="#ff1414"
+
+# CPU: gris oscuro a rojo
+theme[cpu_start]="#4d4d4d"
+theme[cpu_mid]="#a3a3a3"
+theme[cpu_end]="#ff1414"
+
+# Memoria / disco
+theme[free_start]="#4d4d4d"
+theme[free_mid]="#707070"
+theme[free_end]="#a3a3a3"
+theme[cached_start]="#4d4d4d"
+theme[cached_mid]="#707070"
+theme[cached_end]="#a3a3a3"
+theme[available_start]="#707070"
+theme[available_mid]="#a3a3a3"
+theme[available_end]="#c7c7c7"
+theme[used_start]="#a60000"
+theme[used_mid]="#c80000"
+theme[used_end]="#ff1414"
+
+# Red: descarga en gris, subida en rojo
+theme[download_start]="#4d4d4d"
+theme[download_mid]="#a3a3a3"
+theme[download_end]="#e0e0e0"
+theme[upload_start]="#a60000"
+theme[upload_mid]="#c80000"
+theme[upload_end]="#ff1414"
+
+# Procesos
+theme[process_start]="#707070"
+theme[process_mid]="#a3a3a3"
+theme[process_end]="#ff1414"
+
+# Gradiente general (fondo a primer plano)
+theme[gradient_color_0]="#151515"
+theme[gradient_color_1]="#1f1f1f"
+theme[gradient_color_2]="#292929"
+theme[gradient_color_3]="#4d4d4d"
+theme[gradient_color_4]="#707070"
+theme[gradient_color_5]="#a3a3a3"
+theme[gradient_color_6]="#c7c7c7"
+theme[gradient_color_7]="#e0e0e0"

@@ -1,0 +1,237 @@
+# PRESIONLAB Minimal: eza (ls) en grises con acento rojo
+colourful: false
+
+filekinds:
+  normal: {foreground: "#c7c7c7"}
+  directory: {foreground: "#e0e0e0", is_bold: true}
+  symlink: {foreground: "#a3a3a3", is_italic: true}
+  pipe: {foreground: "#707070"}
+  block_device: {foreground: "#a3a3a3"}
+  char_device: {foreground: "#a3a3a3"}
+  socket: {foreground: "#707070"}
+  special: {foreground: "#707070"}
+  executable: {foreground: "#ff1414", is_bold: true}
+  mount_point: {foreground: "#e0e0e0", is_underline: true}
+
+perms:
+  user_read: {foreground: "#c7c7c7"}
+  user_write: {foreground: "#ff1414"}
+  user_execute_file: {foreground: "#ff1414", is_bold: true}
+  user_execute_other: {foreground: "#a3a3a3"}
+  group_read: {foreground: "#707070"}
+  group_write: {foreground: "#a60000"}
+  group_execute: {foreground: "#707070"}
+  other_read: {foreground: "#4d4d4d"}
+  other_write: {foreground: "#a60000"}
+  other_execute: {foreground: "#4d4d4d"}
+  special_user_file: {foreground: "#ff1414"}
+  special_other: {foreground: "#707070"}
+  attribute: {foreground: "#707070"}
+
+size:
+  major: {foreground: "#a3a3a3"}
+  minor: {foreground: "#707070"}
+  number_byte: {foreground: "#a3a3a3"}
+  number_kilo: {foreground: "#a3a3a3"}
+  number_mega: {foreground: "#c7c7c7"}
+  number_giga: {foreground: "#e0e0e0"}
+  number_huge: {foreground: "#ff1414"}
+  unit_byte: {foreground: "#707070"}
+  unit_kilo: {foreground: "#707070"}
+  unit_mega: {foreground: "#707070"}
+  unit_giga: {foreground: "#707070"}
+  unit_huge: {foreground: "#ff1414"}
+
+users:
+  user_you: {foreground: "#c7c7c7"}
+  user_root: {foreground: "#ff1414"}
+  user_other: {foreground: "#707070"}
+  group_yours: {foreground: "#a3a3a3"}
+  group_other: {foreground: "#707070"}
+  group_root: {foreground: "#ff1414"}
+
+links:
+  normal: {foreground: "#a3a3a3"}
+  multi_link_file: {foreground: "#ff1414"}
+
+git:
+  new: {foreground: "#c7c7c7"}
+  modified: {foreground: "#ff1414"}
+  deleted: {foreground: "#a60000"}
+  renamed: {foreground: "#a3a3a3"}
+  typechange: {foreground: "#a3a3a3"}
+  ignored: {foreground: "#4d4d4d"}
+  conflicted: {foreground: "#ff1414", is_bold: true}
+
+git_repo:
+  branch_main: {foreground: "#c7c7c7"}
+  branch_other: {foreground: "#a3a3a3"}
+  git_clean: {foreground: "#707070"}
+  git_dirty: {foreground: "#ff1414"}
+
+file_type:
+  image: {foreground: "#c7c7c7"}
+  video: {foreground: "#c7c7c7"}
+  music: {foreground: "#c7c7c7"}
+  lossless: {foreground: "#c7c7c7"}
+  crypto: {foreground: "#ff1414"}
+  document: {foreground: "#c7c7c7"}
+  compressed: {foreground: "#a3a3a3"}
+  temp: {foreground: "#4d4d4d"}
+  compiled: {foreground: "#707070"}
+  build: {foreground: "#e0e0e0", is_underline: true}
+  source: {foreground: "#c7c7c7"}
+
+punctuation: {foreground: "#4d4d4d"}
+date: {foreground: "#707070"}
+inode: {foreground: "#707070"}
+blocks: {foreground: "#707070"}
+header: {foreground: "#a3a3a3", is_underline: true}
+octal: {foreground: "#707070"}
+flags: {foreground: "#707070"}
+
+symlink_path: {foreground: "#a3a3a3"}
+control_char: {foreground: "#ff1414"}
+broken_symlink: {foreground: "#ff1414", is_underline: true}
+broken_path_overlay: {foreground: "#a60000"}
+
+# PRESIONLAB Samurái: icono de carpeta en rojo con el nombre en blanco.
+# eza no deja dar color al icono por tipo (solo por nombre o extensión),
+# así que se listan las carpetas más comunes; las demás llevan el icono
+# del color de su nombre.
+filenames:
+  ".agents": {icon: {style: {foreground: "#ff1414"}}}
+  ".cache": {icon: {style: {foreground: "#ff1414"}}}
+  ".claude": {icon: {style: {foreground: "#ff1414"}}}
+  ".codex": {icon: {style: {foreground: "#ff1414"}}}
+  ".config": {icon: {style: {foreground: "#ff1414"}}}
+  ".gemini": {icon: {style: {foreground: "#ff1414"}}}
+  ".git": {icon: {style: {foreground: "#ff1414"}}}
+  ".hermes": {icon: {style: {foreground: "#ff1414"}}}
+  ".local": {icon: {style: {foreground: "#ff1414"}}}
+  ".pi": {icon: {style: {foreground: "#ff1414"}}}
+  ".ssh": {icon: {style: {foreground: "#ff1414"}}}
+  "BraveSoftware": {icon: {style: {foreground: "#ff1414"}}}
+  "Descargas": {icon: {style: {foreground: "#ff1414"}}}
+  "Desktop": {icon: {style: {foreground: "#ff1414"}}}
+  "Documentos": {icon: {style: {foreground: "#ff1414"}}}
+  "Documents": {icon: {style: {foreground: "#ff1414"}}}
+  "Downloads": {icon: {style: {foreground: "#ff1414"}}}
+  "Escritorio": {icon: {style: {foreground: "#ff1414"}}}
+  "ImageMagick": {icon: {style: {foreground: "#ff1414"}}}
+  "Imágenes": {icon: {style: {foreground: "#ff1414"}}}
+  "Music": {icon: {style: {foreground: "#ff1414"}}}
+  "Música": {icon: {style: {foreground: "#ff1414"}}}
+  "Pictures": {icon: {style: {foreground: "#ff1414"}}}
+  "Plantillas": {icon: {style: {foreground: "#ff1414"}}}
+  "Projects": {icon: {style: {foreground: "#ff1414"}}}
+  "Proyectos": {icon: {style: {foreground: "#ff1414"}}}
+  "Public": {icon: {style: {foreground: "#ff1414"}}}
+  "Público": {icon: {style: {foreground: "#ff1414"}}}
+  "Screenshots": {icon: {style: {foreground: "#ff1414"}}}
+  "Templates": {icon: {style: {foreground: "#ff1414"}}}
+  "Videos": {icon: {style: {foreground: "#ff1414"}}}
+  "Vídeos": {icon: {style: {foreground: "#ff1414"}}}
+  "Wallpaper": {icon: {style: {foreground: "#ff1414"}}}
+  "Work": {icon: {style: {foreground: "#ff1414"}}}
+  "agent": {icon: {style: {foreground: "#ff1414"}}}
+  "alacritty": {icon: {style: {foreground: "#ff1414"}}}
+  "assets": {icon: {style: {foreground: "#ff1414"}}}
+  "autostart": {icon: {style: {foreground: "#ff1414"}}}
+  "backgrounds": {icon: {style: {foreground: "#ff1414"}}}
+  "backups": {icon: {style: {foreground: "#ff1414"}}}
+  "bin": {icon: {style: {foreground: "#ff1414"}}}
+  "btop": {icon: {style: {foreground: "#ff1414"}}}
+  "build": {icon: {style: {foreground: "#ff1414"}}}
+  "cache": {icon: {style: {foreground: "#ff1414"}}}
+  "chromium": {icon: {style: {foreground: "#ff1414"}}}
+  "claude-cli-nodejs": {icon: {style: {foreground: "#ff1414"}}}
+  "config": {icon: {style: {foreground: "#ff1414"}}}
+  "dconf": {icon: {style: {foreground: "#ff1414"}}}
+  "ddcutil": {icon: {style: {foreground: "#ff1414"}}}
+  "dist": {icon: {style: {foreground: "#ff1414"}}}
+  "doc": {icon: {style: {foreground: "#ff1414"}}}
+  "docs": {icon: {style: {foreground: "#ff1414"}}}
+  "environment.d": {icon: {style: {foreground: "#ff1414"}}}
+  "etc": {icon: {style: {foreground: "#ff1414"}}}
+  "evince": {icon: {style: {foreground: "#ff1414"}}}
+  "extras": {icon: {style: {foreground: "#ff1414"}}}
+  "eza": {icon: {style: {foreground: "#ff1414"}}}
+  "fastfetch": {icon: {style: {foreground: "#ff1414"}}}
+  "fcitx": {icon: {style: {foreground: "#ff1414"}}}
+  "fcitx5": {icon: {style: {foreground: "#ff1414"}}}
+  "file-history": {icon: {style: {foreground: "#ff1414"}}}
+  "fontconfig": {icon: {style: {foreground: "#ff1414"}}}
+  "fonts": {icon: {style: {foreground: "#ff1414"}}}
+  "foot": {icon: {style: {foreground: "#ff1414"}}}
+  "gh": {icon: {style: {foreground: "#ff1414"}}}
+  "ghostty": {icon: {style: {foreground: "#ff1414"}}}
+  "git": {icon: {style: {foreground: "#ff1414"}}}
+  "glycin": {icon: {style: {foreground: "#ff1414"}}}
+  "gnome-desktop-thumbnailer": {icon: {style: {foreground: "#ff1414"}}}
+  "google-chrome": {icon: {style: {foreground: "#ff1414"}}}
+  "google-chrome-beta": {icon: {style: {foreground: "#ff1414"}}}
+  "google-chrome-unstable": {icon: {style: {foreground: "#ff1414"}}}
+  "gstreamer-1.0": {icon: {style: {foreground: "#ff1414"}}}
+  "gtk-3.0": {icon: {style: {foreground: "#ff1414"}}}
+  "gtk-4.0": {icon: {style: {foreground: "#ff1414"}}}
+  "herdr": {icon: {style: {foreground: "#ff1414"}}}
+  "hypr": {icon: {style: {foreground: "#ff1414"}}}
+  "hyprland-preview-share-picker": {icon: {style: {foreground: "#ff1414"}}}
+  "ibus": {icon: {style: {foreground: "#ff1414"}}}
+  "icons": {icon: {style: {foreground: "#ff1414"}}}
+  "images": {icon: {style: {foreground: "#ff1414"}}}
+  "img": {icon: {style: {foreground: "#ff1414"}}}
+  "imv": {icon: {style: {foreground: "#ff1414"}}}
+  "include": {icon: {style: {foreground: "#ff1414"}}}
+  "kitty": {icon: {style: {foreground: "#ff1414"}}}
+  "lazygit": {icon: {style: {foreground: "#ff1414"}}}
+  "lib": {icon: {style: {foreground: "#ff1414"}}}
+  "libreoffice": {icon: {style: {foreground: "#ff1414"}}}
+  "mesa_shader_cache": {icon: {style: {foreground: "#ff1414"}}}
+  "microsoft-edge": {icon: {style: {foreground: "#ff1414"}}}
+  "microsoft-edge-dev": {icon: {style: {foreground: "#ff1414"}}}
+  "mise": {icon: {style: {foreground: "#ff1414"}}}
+  "mpv": {icon: {style: {foreground: "#ff1414"}}}
+  "nautilus": {icon: {style: {foreground: "#ff1414"}}}
+  "node_modules": {icon: {style: {foreground: "#ff1414"}}}
+  "nvim": {icon: {style: {foreground: "#ff1414"}}}
+  "obsidian": {icon: {style: {foreground: "#ff1414"}}}
+  "omarchy": {icon: {style: {foreground: "#ff1414"}}}
+  "omarchy-presionlab-glass-theme": {icon: {style: {foreground: "#ff1414"}}}
+  "omarchy-presionlab-samurai-theme": {icon: {style: {foreground: "#ff1414"}}}
+  "opencode": {icon: {style: {foreground: "#ff1414"}}}
+  "pip": {icon: {style: {foreground: "#ff1414"}}}
+  "plugins": {icon: {style: {foreground: "#ff1414"}}}
+  "projects": {icon: {style: {foreground: "#ff1414"}}}
+  "public": {icon: {style: {foreground: "#ff1414"}}}
+  "pulse": {icon: {style: {foreground: "#ff1414"}}}
+  "quickshell": {icon: {style: {foreground: "#ff1414"}}}
+  "radv_builtin_shaders": {icon: {style: {foreground: "#ff1414"}}}
+  "scripts": {icon: {style: {foreground: "#ff1414"}}}
+  "session-env": {icon: {style: {foreground: "#ff1414"}}}
+  "sessions": {icon: {style: {foreground: "#ff1414"}}}
+  "share": {icon: {style: {foreground: "#ff1414"}}}
+  "shell-snapshots": {icon: {style: {foreground: "#ff1414"}}}
+  "sigstore-rust": {icon: {style: {foreground: "#ff1414"}}}
+  "skills": {icon: {style: {foreground: "#ff1414"}}}
+  "src": {icon: {style: {foreground: "#ff1414"}}}
+  "starship": {icon: {style: {foreground: "#ff1414"}}}
+  "state": {icon: {style: {foreground: "#ff1414"}}}
+  "static": {icon: {style: {foreground: "#ff1414"}}}
+  "superwhisper": {icon: {style: {foreground: "#ff1414"}}}
+  "systemd": {icon: {style: {foreground: "#ff1414"}}}
+  "test": {icon: {style: {foreground: "#ff1414"}}}
+  "tests": {icon: {style: {foreground: "#ff1414"}}}
+  "themes": {icon: {style: {foreground: "#ff1414"}}}
+  "thumbnails": {icon: {style: {foreground: "#ff1414"}}}
+  "tmp": {icon: {style: {foreground: "#ff1414"}}}
+  "tmux": {icon: {style: {foreground: "#ff1414"}}}
+  "tracker3": {icon: {style: {foreground: "#ff1414"}}}
+  "tries": {icon: {style: {foreground: "#ff1414"}}}
+  "var": {icon: {style: {foreground: "#ff1414"}}}
+  "vendor": {icon: {style: {foreground: "#ff1414"}}}
+  "wireplumber": {icon: {style: {foreground: "#ff1414"}}}
+  "xdg-desktop-portal": {icon: {style: {foreground: "#ff1414"}}}
+  "yay": {icon: {style: {foreground: "#ff1414"}}}
+  "zen": {icon: {style: {foreground: "#ff1414"}}}

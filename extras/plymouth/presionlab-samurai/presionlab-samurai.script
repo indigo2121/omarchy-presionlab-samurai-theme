@@ -1,0 +1,105 @@
+# PRESIONLAB Samurái: Plymouth (contraseña del disco, arranque, apagado y reinicio)
+# Fondo negro con el samurái y el logo original pequeño abajo (vienen en la imagen).
+# Solo se dibuja lo que pide el sistema: el campo de la contraseña cuando la pide
+# y sus mensajes. Nada de "Apagando…", círculo de carga ni barra de progreso.
+
+Window.SetBackgroundTopColor(0.039, 0.039, 0.039);
+Window.SetBackgroundBottomColor(0.039, 0.039, 0.039);
+
+W = Window.GetWidth();
+H = Window.GetHeight();
+mode = Plymouth.GetMode();
+shutting_down = (mode == "shutdown" || mode == "reboot");
+
+if (shutting_down) bg.image = Image("bg-shutdown.png");
+else bg.image = Image("bg-boot.png");
+bg.sprite = Sprite(bg.image.Scale(W, H));
+bg.sprite.SetPosition(0, 0, -100);
+
+#----------------------------------------- Contraseña del disco --------------------------------
+# Las imágenes están hechas para 1080 px de alto; se colocan en proporción.
+
+prompt.image = Image("prompt.png");
+prompt.sprite = Sprite(prompt.image);
+prompt.y = Math.Int(H * 624 / 1080);
+prompt.sprite.SetPosition(W / 2 - prompt.image.GetWidth() / 2, prompt.y, 10001);
+prompt.sprite.SetOpacity(0);
+
+entry.image = Image("entry.png");
+entry.sprite = Sprite(entry.image);
+entry.y = prompt.y + prompt.image.GetHeight() + 8;
+entry.sprite.SetPosition(W / 2 - entry.image.GetWidth() / 2, entry.y, 10001);
+entry.sprite.SetOpacity(0);
+
+bullet.image = Image("bullet.png");
+bullet.size = 8;
+bullet.gap = 10;
+bullet.sprites = [];
+
+cursor.image = Image("cursor.png");
+cursor.sprite = Sprite(cursor.image);
+cursor.sprite.SetOpacity(0);
+
+fun hide_password_dialog() {
+  prompt.sprite.SetOpacity(0);
+  entry.sprite.SetOpacity(0);
+  cursor.sprite.SetOpacity(0);
+  for (index = 0; bullet.sprites[index]; index++) {
+    bullet.sprites[index].SetOpacity(0);
+  }
+}
+
+fun display_normal_callback() {
+  hide_password_dialog();
+}
+
+fun display_password_callback(prompt_text, bullets) {
+  prompt.sprite.SetOpacity(1);
+  entry.sprite.SetOpacity(1);
+
+  for (index = 0; bullet.sprites[index]; index++) {
+    bullet.sprites[index].SetOpacity(0);
+  }
+
+  max_bullets = 18;
+  bullets_to_show = bullets;
+  if (bullets_to_show > max_bullets) bullets_to_show = max_bullets;
+
+  # Puntos centrados sobre la raya roja, seguidos del cursor rojo
+  step = bullet.size + bullet.gap;
+  row_width = bullets_to_show * step + 2;
+  start_x = W / 2 - row_width / 2;
+  center_y = entry.y + entry.image.GetHeight() / 2;
+
+  for (index = 0; index < bullets_to_show; index++) {
+    if (!bullet.sprites[index]) {
+      bullet.sprites[index] = Sprite(bullet.image.Scale(bullet.size, bullet.size));
+    }
+    bullet.sprites[index].SetPosition(start_x + index * step, center_y - bullet.size / 2, 10002);
+    bullet.sprites[index].SetOpacity(1);
+  }
+
+  cursor.sprite.SetPosition(start_x + bullets_to_show * step, center_y - cursor.image.GetHeight() / 2, 10002);
+  cursor.sprite.SetOpacity(1);
+}
+
+Plymouth.SetDisplayNormalFunction(display_normal_callback);
+Plymouth.SetDisplayPasswordFunction(display_password_callback);
+
+#----------------------------------------- Mensajes del sistema --------------------------------
+
+message_sprite = Sprite();
+message_sprite.SetPosition(10, 10, 10000);
+
+fun display_message_callback(text) {
+  message = Image.Text(text, 0.78, 0.78, 0.78);
+  message_sprite.SetImage(message);
+  message_sprite.SetOpacity(1);
+}
+
+fun hide_message_callback(text) {
+  message_sprite.SetOpacity(0);
+}
+
+Plymouth.SetDisplayMessageFunction(display_message_callback);
+Plymouth.SetHideMessageFunction(hide_message_callback);
